@@ -302,6 +302,7 @@ export async function getContentSummaries(
   if (options.includeDrafts) return queryContentSummaries(kind, parentSlug, true);
 
   const cacheKey = ["content-summaries-v2", kind, parentSlug];
+  if (kind === "article") cacheKey.push("encryption-standards-138");
   if (kind === "glossary") cacheKey.push("core-glossary-examples-113", "gemini-4-neon-137");
   if (kind === "guide") cacheKey.push("qwen-hardware-checks-114");
   if (kind === "comparison") cacheKey.push("gpt-6-2-comparison-135");
