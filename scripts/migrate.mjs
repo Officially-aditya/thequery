@@ -144,6 +144,7 @@ const migrations = [
   { id: "136_correct_gpt_6_2_astra_sol_and_comparison", file: new URL("../db/migrations/136_correct_gpt_6_2_astra_sol_and_comparison.sql", import.meta.url) },
   { id: "137_add_gemini_4_neon", file: new URL("../db/migrations/137_add_gemini_4_neon.sql", import.meta.url) },
   { id: "138_publish_encryption_standards_article", file: new URL("../db/migrations/138_publish_encryption_standards_article.sql", import.meta.url) },
+  { id: "139_add_amazon_ergo", file: new URL("../db/migrations/139_add_amazon_ergo.sql", import.meta.url) },
 ];
 
 const { loadEnvConfig } = nextEnv;
