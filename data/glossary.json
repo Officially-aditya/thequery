@@ -6576,6 +6576,64 @@
     "analogy": "Like a highlighter that marks every person, place, company, and date in a document automatically."
   },
   {
+    "name": "Nano Banana 3",
+    "slug": "nano-banana-3",
+    "shortDef": "Google DeepMind's image generation and editing model with object-level edits, transparent PNGs, layered SVG output, and upscaling to 8K.",
+    "fullDef": "Google DeepMind released Nano Banana 3 on December 8, 2026. The model can generate an image from a prompt, isolate objects in an existing image, and build up edits over several turns. Google adapted it from Gemini 3.6 Flash and uses other Gemini models, including Gemini 4 Hydrogen, for some extended capabilities.\n\n## Core profile\n\n| Specification | Nano Banana 3 |\n| --- | --- |\n| Developer | Google DeepMind |\n| Release date | December 8, 2026 |\n| Gemini API model ID | `gemini-nano-banana-3` |\n| Gemini API inputs | Text, images, and video |\n| Gemini API outputs | Images and text |\n| Gemini API token limits | 131,072 input and 65,536 output per request |\n| Image resolution | Native 1K and 2K, with upscaling to 4K or 8K |\n| Thinking levels | Minimal, medium (default), and high |\n| Access | Proprietary hosted model |\n\nDeepMind's technical card lists a model-level context window of up to 1 million tokens. The lower input limit in the table is the one Google publishes for requests to the Gemini Developer API.\n\n## Object editing, layers, and SVG\n\nThe editor can target an object from a tap, a scribble, or a text description. Developers can also supply a black-and-white mask, where white marks the region the model is allowed to edit. A catalog team could use a mask to replace the surface under a product while preserving the product itself.\n\nLayer decomposition turns a flattened image into three to six full-canvas PNG layers. It works like stacking clear sheets, with a separate layer for the backdrop and each group of foreground elements. When the model fills in an area that was hidden behind an object, it generates those missing pixels. The model can also generate or export individual assets as transparent PNGs.\n\nThe API and Google Flow can return a layered SVG. A poster headline in that file can remain editable text, while photographic elements can be embedded as raster layers. Google also documents direct upscaling for existing images and support for up to 14 reference images when composing a new one.\n\n## Benchmarks\n\nGoogle DeepMind tested Nano Banana 3 and Nano Banana 2.1 with thinking enabled. Its December 2026 evaluation reports Elo scores from side-by-side human comparisons, along with separate scores for transparency and precise editing.\n\n| Google DeepMind evaluation | Nano Banana 3 | Nano Banana 2.1 | GPT-Image-2.5 Sunburst |\n| --- | ---: | ---: | ---: |\n| Character consistency (Elo) | 1,053 ± 14 | 960 ± 20 | 1,016 ± 9 |\n| Layer decomposition (Elo) | 1,109 ± 24 | Unreported | 997 ± 17 |\n| Color control (Elo) | 1,033 ± 20.5 | 879 ± 14.5 | 1,146 ± 17 |\n| Stylization (Elo) | 1,040 ± 17.5 | 1,098 ± 13 | 970 ± 11.5 |\n| Precise editing (score) | 0.824 | 0.701 | 0.794 |\n| Transparency (score) | 0.930 | 0.429 | 0.922 |\n\nGoogle's table gives Nano Banana 3 a higher precise-edit score than both comparison models. Nano Banana 2.1 scored higher on stylization and GPT-Image-2.5 Sunburst scored higher on color control.\n\nOn Arena's independent December 8 leaderboards, Nano Banana 3 placed second of 51 for multi-image editing (1,498 ± 11), fourth of 66 for single-image editing (1,480 ± 10), and seventh of 89 for text-to-image generation (1,356 ± 13). Each leaderboard measures user preferences on a different task.\n\n## Gemini API pricing\n\nGoogle lists these USD prices for square image outputs. Text and media inputs, and any generated text or thinking tokens, are billed separately.\n\n| Resolution | Standard per image | Batch per image |\n| --- | ---: | ---: |\n| 1K (1,024 × 1,024) | $0.0336 | $0.0168 |\n| 2K (2,048 × 2,048) | $0.0504 | $0.0252 |\n| 4K (4,096 × 4,096) | $0.113 | $0.0567 |\n| 8K (8,192 × 8,192) | $0.3402 | $0.1701 |\n\nStandard rates per million tokens are $1.50 for input, $7.50 for text and thinking output, and $30 for image output. Batch rates are half the standard token rates. Layered SVGs are billed for text and generated raster output. The 1K image-output price matches Nano Banana 2.1.\n\n## Availability and limitations\n\nGoogle began rolling out Nano Banana 3 to free and paid Gemini app users aged 18 and older, with usage limits that vary by plan. Developers can call it through `generateContent` or the Interactions API on the paid Gemini Developer API tier. It is also rolling out through Google AI Studio, Google Flow, and Gemini for business, with features varying by product.\n\nDeepMind reports that small text can blur at 1K, long passages of text can render poorly, and characters may change appearance across edits. Google says generated and edited images carry a SynthID watermark and C2PA Content Credentials, which document the image's origin and edit history.",
+    "category": "Models & Architectures",
+    "relatedTerms": [
+      "google-deepmind",
+      "gemini-4-hydrogen",
+      "gpt-image-2",
+      "computer-vision",
+      "synthid",
+      "benchmark"
+    ],
+    "references": [
+      {
+        "title": "Introducing Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      },
+      {
+        "title": "Google DeepMind Nano Banana 3 model card",
+        "url": "https://deepmind.google/models/model-cards/nano-banana-3/"
+      },
+      {
+        "title": "Gemini Developer API model reference",
+        "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3"
+      },
+      {
+        "title": "Gemini API image generation and editing guide",
+        "url": "https://aistudio.google.com/docs/image-generation"
+      },
+      {
+        "title": "Nano Banana 3 Gemini API pricing",
+        "url": "https://aistudio.google.com/docs/pricing#gemini-nano-banana-3"
+      },
+      {
+        "title": "Arena multi-image editing results",
+        "url": "https://arena.ai/leaderboard/image/image-edit/multi-image/models/gemini-nano-banana-3-jjha"
+      },
+      {
+        "title": "Arena single-image editing results",
+        "url": "https://arena.ai/leaderboard/image/image-edit/single-image/models/gemini-nano-banana-3-jjha"
+      },
+      {
+        "title": "Arena text-to-image results",
+        "url": "https://arena.ai/leaderboard/image/text-to-image/models/gemini-nano-banana-3-jjha"
+      }
+    ],
+    "seoDescription": "Nano Banana 3 model card covering Google's image editing, layered SVG, 8K upscaling, Gemini API pricing, and independent image benchmarks.",
+    "seoKeywords": [
+      "Google Nano Banana 3",
+      "gemini-nano-banana-3",
+      "Nano Banana 3 API",
+      "Nano Banana 3 layered SVG",
+      "Nano Banana 3 8K"
+    ],
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "name": "Natural Language Processing",
     "slug": "natural-language-processing",
     "shortDef": "A branch of AI focused on enabling computers to understand, interpret, generate, and interact with human language in useful ways.",

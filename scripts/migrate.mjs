@@ -145,6 +145,7 @@ const migrations = [
   { id: "137_add_gemini_4_neon", file: new URL("../db/migrations/137_add_gemini_4_neon.sql", import.meta.url) },
   { id: "138_publish_encryption_standards_article", file: new URL("../db/migrations/138_publish_encryption_standards_article.sql", import.meta.url) },
   { id: "139_add_amazon_ergo", file: new URL("../db/migrations/139_add_amazon_ergo.sql", import.meta.url) },
+  { id: "140_add_nano_banana_3", file: new URL("../db/migrations/140_add_nano_banana_3.sql", import.meta.url) },
 ];
 
 const { loadEnvConfig } = nextEnv;
