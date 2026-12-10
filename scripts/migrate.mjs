@@ -146,6 +146,7 @@ const migrations = [
   { id: "138_publish_encryption_standards_article", file: new URL("../db/migrations/138_publish_encryption_standards_article.sql", import.meta.url) },
   { id: "139_add_amazon_ergo", file: new URL("../db/migrations/139_add_amazon_ergo.sql", import.meta.url) },
   { id: "140_add_nano_banana_3", file: new URL("../db/migrations/140_add_nano_banana_3.sql", import.meta.url) },
+  { id: "141_publish_nano_banana_3_vs_2_1", file: new URL("../db/migrations/141_publish_nano_banana_3_vs_2_1.sql", import.meta.url) },
 ];
 
 const { loadEnvConfig } = nextEnv;
