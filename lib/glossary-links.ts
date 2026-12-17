@@ -33,7 +33,7 @@ const getLinkMap = unstable_cache(
       comparisons,
     }).terms;
   },
-  ["glossary-learn-more-v5"],
+  ["glossary-learn-more-v6"],
   { tags: ["content:glossary", "content:book", "content:chapter", "content:guide", "content:article", "content:comparison"] },
 );
 
