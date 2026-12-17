@@ -263,7 +263,7 @@ export async function getContentItems(
 
   // Content migrations update rows outside the admin's tag invalidation.
   const cacheKey = ["content-items", kind, parentSlug];
-  if (kind === "glossary") cacheKey.push("core-glossary-examples-113", "nano-banana-3-140");
+  if (kind === "glossary") cacheKey.push("core-glossary-examples-113", "gpt-6-3-astra-142");
   if (kind === "guide") cacheKey.push("qwen-hardware-checks-114");
   if (kind === "comparison") cacheKey.push("nano-banana-comparison-141");
 
@@ -284,7 +284,7 @@ export async function getContentItem(
   if (includeDrafts) return queryContentItem(kind, slug, resolvedParentSlug, true);
 
   const cacheKey = ["content-item-v2", kind, resolvedParentSlug, slug];
-  if (kind === "glossary") cacheKey.push("core-glossary-examples-113", "nano-banana-3-140");
+  if (kind === "glossary") cacheKey.push("core-glossary-examples-113", "gpt-6-3-astra-142");
   if (kind === "guide" && slug === "qwen-3-8-27b-install-run") cacheKey.push("qwen-hardware-checks-114");
   if (kind === "comparison") cacheKey.push("nano-banana-comparison-141");
 
@@ -304,7 +304,7 @@ export async function getContentSummaries(
 
   const cacheKey = ["content-summaries-v2", kind, parentSlug];
   if (kind === "article") cacheKey.push("encryption-standards-138");
-  if (kind === "glossary") cacheKey.push("core-glossary-examples-113", "nano-banana-3-140");
+  if (kind === "glossary") cacheKey.push("core-glossary-examples-113", "gpt-6-3-astra-142");
   if (kind === "guide") cacheKey.push("qwen-hardware-checks-114");
   if (kind === "comparison") cacheKey.push("nano-banana-comparison-141");
 
@@ -317,7 +317,7 @@ export async function getContentSummaries(
 
 export async function getContentIndex(kind: ContentKind): Promise<ContentIndexItem[]> {
   const cacheKey = ["content-index", kind];
-  if (kind === "glossary") cacheKey.push("nano-banana-3-140");
+  if (kind === "glossary") cacheKey.push("gpt-6-3-astra-142");
   if (kind === "comparison") cacheKey.push("nano-banana-comparison-141");
   return unstable_cache(
     () => queryContentIndex(kind),

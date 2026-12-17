@@ -147,6 +147,7 @@ const migrations = [
   { id: "139_add_amazon_ergo", file: new URL("../db/migrations/139_add_amazon_ergo.sql", import.meta.url) },
   { id: "140_add_nano_banana_3", file: new URL("../db/migrations/140_add_nano_banana_3.sql", import.meta.url) },
   { id: "141_publish_nano_banana_3_vs_2_1", file: new URL("../db/migrations/141_publish_nano_banana_3_vs_2_1.sql", import.meta.url) },
+  { id: "142_add_gpt_6_3_astra", file: new URL("../db/migrations/142_add_gpt_6_3_astra.sql", import.meta.url) },
 ];
 
 const { loadEnvConfig } = nextEnv;

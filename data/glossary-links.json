@@ -1,15 +1,15 @@
 {
   "sources": {
-    "terms": 351,
+    "terms": 354,
     "chapters": 27,
     "guides": 6,
-    "articles": 116,
-    "comparisons": 13
+    "articles": 117,
+    "comparisons": 14
   },
   "coverage": {
-    "termsWithLinks": 239,
-    "totalLinks": 667,
-    "unlinkedTerms": 112
+    "termsWithLinks": 240,
+    "totalLinks": 669,
+    "unlinkedTerms": 114
   },
   "terms": {
     "a2a": [
@@ -301,6 +301,13 @@
     ],
     "algorithm": [
       {
+        "kind": "article",
+        "href": "/articles/are-encryption-standards-obsolete-now",
+        "label": "Are Encryption Standards Obsolete now?",
+        "context": "Article",
+        "mentions": 7
+      },
+      {
         "kind": "chapter",
         "href": "/books/ai-from-first-principles/classical-machine-learning",
         "label": "Chapter 3 - Classical Machine Learning: Thinking in Features",
@@ -320,13 +327,6 @@
         "label": "Google's TurboQuant Cuts AI Memory 6x",
         "context": "Article",
         "mentions": 2
-      },
-      {
-        "kind": "chapter",
-        "href": "/books/ai-from-first-principles/math-you-cant-escape",
-        "label": "Chapter 2 - Math You Can't Escape (But Can Tame)",
-        "context": "AI: From First Principles",
-        "mentions": 1
       }
     ],
     "anthropic": [
@@ -2435,6 +2435,13 @@
     "google-deepmind": [
       {
         "kind": "comparison",
+        "href": "/comparisons/nano-banana-3-vs-nano-banana-2-1",
+        "label": "Nano Banana 3 vs Nano Banana 2.1",
+        "context": "Comparison",
+        "mentions": 2
+      },
+      {
+        "kind": "comparison",
         "href": "/comparisons/gemini-4-argon-vs-opus-5-5",
         "label": "Gemini 4 Argon vs Claude Opus 5.5",
         "context": "Comparison",
@@ -3584,6 +3591,15 @@
         "label": "Chapter 9 - Hands-On Projects",
         "context": "RAG + Knowledge Graph Master Course",
         "mentions": 1
+      }
+    ],
+    "nano-banana-3": [
+      {
+        "kind": "comparison",
+        "href": "/comparisons/nano-banana-3-vs-nano-banana-2-1",
+        "label": "Nano Banana 3 vs Nano Banana 2.1",
+        "context": "Comparison",
+        "mentions": 8
       }
     ],
     "natural-language-processing": [
