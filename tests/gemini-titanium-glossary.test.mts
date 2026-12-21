@@ -38,8 +38,8 @@ test("Gemini Titanium migration is registered and builds the glossary, model, an
 
   assert.match(runner, /143_add_gemini_titanium/);
   assert.match(contentLib, /gemini-titanium-143/);
-  assert.match(modelsLib, /model-catalog-options-v6/);
-  assert.match(linksLib, /glossary-learn-more-v6/);
+  assert.match(modelsLib, /model-catalog-options-v\d+/);
+  assert.match(linksLib, /glossary-learn-more-v\d+/);
   assert.match(migration, /'glossary:gemini-titanium'/);
   assert.match(migration, /'gemini-titanium'/);
   assert.match(migration, /'glossary\/gemini-titanium'/);

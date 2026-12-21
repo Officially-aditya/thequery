@@ -149,6 +149,7 @@ const migrations = [
   { id: "141_publish_nano_banana_3_vs_2_1", file: new URL("../db/migrations/141_publish_nano_banana_3_vs_2_1.sql", import.meta.url) },
   { id: "142_add_gpt_6_3_astra", file: new URL("../db/migrations/142_add_gpt_6_3_astra.sql", import.meta.url) },
   { id: "143_add_gemini_titanium", file: new URL("../db/migrations/143_add_gemini_titanium.sql", import.meta.url) },
+  { id: "144_add_gemini_helium", file: new URL("../db/migrations/144_add_gemini_helium.sql", import.meta.url) },
 ];
 
 const { loadEnvConfig } = nextEnv;
