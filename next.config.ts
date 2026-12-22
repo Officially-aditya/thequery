@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
     return [
       // Preserve equity from article and glossary URLs that were renamed or
       // removed while keeping every editorial link useful to readers.
+      { source: "/glossary/claude-sonnet-5.6", destination: "/glossary/claude-sonnet-5-6", permanent: true },
+      { source: "/glossary/sonnet-5-6", destination: "/glossary/claude-sonnet-5-6", permanent: true },
+      { source: "/glossary/sonnet-5.6", destination: "/glossary/claude-sonnet-5-6", permanent: true },
       { source: "/glossary/claude-opus-5.6", destination: "/glossary/claude-opus-5-6", permanent: true },
       { source: "/glossary/opus-5-6", destination: "/glossary/claude-opus-5-6", permanent: true },
       { source: "/glossary/opus-5.6", destination: "/glossary/claude-opus-5-6", permanent: true },

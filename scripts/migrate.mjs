@@ -151,6 +151,7 @@ const migrations = [
   { id: "143_add_gemini_titanium", file: new URL("../db/migrations/143_add_gemini_titanium.sql", import.meta.url) },
   { id: "144_add_gemini_helium", file: new URL("../db/migrations/144_add_gemini_helium.sql", import.meta.url) },
   { id: "145_add_claude_opus_5_6", file: new URL("../db/migrations/145_add_claude_opus_5_6.sql", import.meta.url) },
+  { id: "146_add_claude_sonnet_5_6", file: new URL("../db/migrations/146_add_claude_sonnet_5_6.sql", import.meta.url) },
 ];
 
 const { loadEnvConfig } = nextEnv;
