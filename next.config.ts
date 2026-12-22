@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
     return [
       // Preserve equity from article and glossary URLs that were renamed or
       // removed while keeping every editorial link useful to readers.
+      { source: "/glossary/claude-opus-5.6", destination: "/glossary/claude-opus-5-6", permanent: true },
+      { source: "/glossary/opus-5-6", destination: "/glossary/claude-opus-5-6", permanent: true },
+      { source: "/glossary/opus-5.6", destination: "/glossary/claude-opus-5-6", permanent: true },
       { source: "/glossary/gemini-4-helium", destination: "/glossary/gemini-helium", permanent: true },
       { source: "/glossary/gpt-6.3-astra", destination: "/glossary/gpt-6-3-astra", permanent: true },
       { source: "/glossary/gpt-6.2-astra", destination: "/glossary/gpt-6-2-astra", permanent: true },

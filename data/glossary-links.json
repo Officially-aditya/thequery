@@ -1,6 +1,6 @@
 {
   "sources": {
-    "terms": 356,
+    "terms": 357,
     "chapters": 27,
     "guides": 6,
     "articles": 117,
@@ -9,7 +9,7 @@
   "coverage": {
     "termsWithLinks": 240,
     "totalLinks": 669,
-    "unlinkedTerms": 116
+    "unlinkedTerms": 117
   },
   "terms": {
     "a2a": [
