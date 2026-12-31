@@ -60,20 +60,6 @@ As of December 31, the US case was the only lawsuit over Umber Finch we could ve
 
 Anthropic has explained why it would want to recognize the same computer twice. It has yet to explain what knowing the state of that computer's antivirus added.
 
-## The game developer who went and got permission
-
-On October 30, the operator of Conflict Simulations LLC [opened an issue on Claude Code's GitHub](https://github.com/anthropics/claude-code/issues/106167). Clients paid the developer to turn board games they owned into digital versions they could play privately. Running on Opus 5.5, Claude Code had started refusing work it had helped with for months.
-
-The developer corrected an important detail in the original report. The clients owned physical copies. The publishers hadn't licensed the digital projects.
-
-When Claude asked for written permission, the developer went and got it. Both publishers gave their approval on the morning of November 4, according to the GitHub thread. The second game's designer, who co-owned its publisher, replied within an hour. Claude accepted that email and let work resume.
-
-Anthropic's Addy Osmani [acknowledged a separate problem with the rule](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-loosens-game-restrictions-claude-will-now-offer-to-build-original-game-in-same-genre-if-asked-to-copy). It was supposed to discourage copying a specific game. It also caught developers who named an existing game to explain how an original one should play. Anthropic revised the instruction in Claude Code 2.1.317.
-
-On December 13, the same developer reported another refusal, this time for a 1990 board game called *3rd Fleet*. The developer said the original publisher had long since closed. Who was supposed to answer that email?
-
-Anthropic wrote the game rule to protect other people's intellectual property. It built Umber Finch to protect its own business. In one case Claude wanted written permission. In the other, Anthropic considered its own approval sufficient.
-
 ## What Opus 5.6 takes away from researchers
 
 On December 21, Anthropic [released Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) with a new restriction on research into pretraining, the stage when a large language model learns from a vast collection of material. Think of the difference between designing a school's entire curriculum and tutoring a graduate for a particular job. The second, called fine-tuning, remains outside the intended scope of this rule.
@@ -89,6 +75,8 @@ Anthropic estimates that the pretraining filter triggers in fewer than 0.1% of s
 For that lab, there's a more consequential detail in [co-founder Sam McCandlish's December 18 explanation](https://www.anthropic.com/news/expanding-safeguards-ai-research). Anthropic deliberately limits how much better its public models get at parts of AI research. Its own research models are exempt from those limits. McCandlish argues that an idea that cuts the cost of training a powerful model can spread worldwide in hours. Anthropic can keep its own discoveries in-house.
 
 That's also a considerable advantage for the lab that sells the research tool.
+
+If you're not allowed to use AI for this kind of research, why was AI built in the first place?
 
 ## 11.4 million accounts banned in six months
 
