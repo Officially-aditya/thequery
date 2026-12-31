@@ -3,7 +3,7 @@
     "terms": 358,
     "chapters": 27,
     "guides": 6,
-    "articles": 117,
+    "articles": 118,
     "comparisons": 14
   },
   "coverage": {
@@ -3058,8 +3058,8 @@
       },
       {
         "kind": "article",
-        "href": "/articles/claude-inline-visuals-charts-whiteboard",
-        "label": "Claude Gets Inline Charts and Diagrams, Free",
+        "href": "/articles/claude-desktop-spyware-umber-finch",
+        "label": "Claude Desktop Shipped a Scanner. Users Call It Spyware.",
         "context": "Article",
         "mentions": 1
       }
