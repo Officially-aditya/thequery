@@ -153,6 +153,7 @@ const migrations = [
   { id: "145_add_claude_opus_5_6", file: new URL("../db/migrations/145_add_claude_opus_5_6.sql", import.meta.url) },
   { id: "146_add_claude_sonnet_5_6", file: new URL("../db/migrations/146_add_claude_sonnet_5_6.sql", import.meta.url) },
   { id: "147_publish_claude_desktop_umber_finch_article", file: new URL("../db/migrations/147_publish_claude_desktop_umber_finch_article.sql", import.meta.url) },
+  { id: "148_add_grok_5_beta", file: new URL("../db/migrations/148_add_grok_5_beta.sql", import.meta.url) },
 ];
 
 const { loadEnvConfig } = nextEnv;

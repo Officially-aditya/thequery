@@ -3,6 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      // Keep the unversioned release URL available when Grok 5 leaves beta.
+      { source: "/glossary/grok-5", destination: "/glossary/grok-5-beta", permanent: false },
       // Preserve equity from article and glossary URLs that were renamed or
       // removed while keeping every editorial link useful to readers.
       { source: "/glossary/claude-sonnet-5.6", destination: "/glossary/claude-sonnet-5-6", permanent: true },

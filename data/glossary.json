@@ -4864,7 +4864,8 @@
       "reinforcement-learning",
       "inference-time-compute",
       "cursor",
-      "grok-4-7"
+      "grok-4-7",
+      "grok-5-beta"
     ],
     "lastUpdated": "2026-08-13",
     "references": [
@@ -4923,7 +4924,8 @@
       "api",
       "reinforcement-learning",
       "inference-time-compute",
-      "cursor"
+      "cursor",
+      "grok-5-beta"
     ],
     "lastUpdated": "2026-09-21",
     "references": [
@@ -4957,6 +4959,76 @@
       "Grok 4.7 DeepSWE",
       "Grok 4.7 Terminal-Bench",
       "SpaceXAI Grok 4.7"
+    ]
+  },
+  {
+    "name": "Grok 5 Beta",
+    "slug": "grok-5-beta",
+    "shortDef": "Grok 5 Beta is a reasoning model from SpaceX Super Intelligence for coding, engineering, and document analysis. It accepts text and images and can use tools to check its work.",
+    "fullDef": "SpaceX Super Intelligence launched Grok 5 Beta on December 31, 2026. One of the biggest gains over [Grok 4.7](/glossary/grok-4-7) came on Terminal-Bench 4.1, which tests whether an [AI agent](/glossary/ai-agent) can complete tasks from the command line. With both models at their highest reasoning settings, the score rose from **25.3% to 67.7%**.\n\n## Access and specifications\n\nYou can [request beta access](https://grok.com/grok-5-beta?mwbv=true) for Grok 5. Grok Build offers the model to accounts in the beta. SpaceX limits [API](/glossary/api) access to selected enterprise teams, so the model may be missing from your team’s list even if you can use it in the app.\n\n| Specification | Grok 5 Beta |\n| --- | --- |\n| API model ID | `grok-5-beta` |\n| Input and output | Text and images in, text out |\n| [Context window](/glossary/context-window) | 576,000 tokens shared by input and output |\n| Default output limit | 128,000 tokens, including reasoning and tool calls |\n| Reasoning effort | `low`, `medium` (default), `high`, `max` |\n| Tools | [Function calling](/glossary/tool-calling), web search, X search, and code execution |\n| Model weights | Proprietary |\n\nApproved teams can send requests to `https://api.grok.com/v1/responses`. The [API documentation](https://docs.grok.com/developers/grok-5-beta) counts output against the context window. A prompt that uses 500,000 tokens leaves 76,000 for reasoning, tool calls, and the answer combined. SpaceX plans to offer a 1M-token window after the beta.\n\n## API pricing\n\nThe [Grok API price sheet](https://docs.grok.com/developers/pricing) lists a 50% beta discount. These are global rates in US dollars per million tokens. At **256,000 prompt tokens**, the higher rate applies to the entire request, including the output.\n\n| Prompt size | Input | Cached input | Output |\n| --- | ---: | ---: | ---: |\n| Under 256K, beta | $1.00 | $0.10 | $3.00 |\n| 256K or more, beta | $2.00 | $0.20 | $6.00 |\n| Under 256K, list | $2.00 | $0.20 | $6.00 |\n| 256K or more, list | $4.00 | $0.40 | $12.00 |\n\nSuppose a code review takes 255,000 uncached input tokens and 10,000 output tokens. At beta rates that costs **$0.285**. Add 1,000 tokens of logs and keep the output length fixed. The same review now costs **$0.572**. Both estimates exclude tool fees. Trimming a redundant log can halve the bill when a prompt sits near that threshold.\n\n## How much reasoning effort to use\n\n[Artificial Analysis](/glossary/artificial-analysis) gave `high` and `max` the same rounded score on its Intelligence Index v5.1.1. At `high`, the model used about 43,100 output tokens per task compared with 73,600 at `max`. That helped cut the average cost per task by **57%**.\n\n| Effort | Index score | Cost per task |\n| --- | ---: | ---: |\n| Low | 48 | $0.47 |\n| Medium | 57 | $1.76 |\n| High | 60 | $2.98 |\n| Max | 60 | $6.97 |\n\nArtificial Analysis calculated the costs using list prices and a weighted average across the [benchmark](/glossary/benchmark) suite.\n\nFor a coding agent, **start with high**. It scored 68.2% on Terminal-Bench 4.1 against 67.7% for max. For professional documents, try both settings. On AA-Briefcase, where agents produce work such as reports and presentations, max scored 1,822 Elo against 1,790 for high.\n\n## Grok 5 Beta vs Grok 4.7\n\nThe [launch results](https://spacexsi.com/news/grok-5) compare Grok 5 Beta at `max` with Grok 4.7 at `xhigh`. The table includes independent evaluations as well as Tesla’s own engineering test.\n\n| Benchmark | Grok 5 Beta | Grok 4.7 |\n| --- | ---: | ---: |\n| AA Intelligence Index v5.1.1 | 60 | 34 |\n| Terminal-Bench 4.1 | 67.7% | 25.3% |\n| Terminal-Bench-Science | 78.6% | 13.3% |\n| CodeBench 4.1 | 67.5% | 48.6% |\n| TeslaBench | 85.3% | 68.9% |\n| OfficeQA Pro V2 | 78.9% | 51.1% |\n| AA-Briefcase v1.1 | 1,822 Elo | 1,628 Elo |\n| HLE-Diamond | 60.2% | 23.2% |\n\nTeslaBench tests changes to embedded software against vehicle simulations. To see how well the gains transfer to your own codebase, pick several bugs you’ve already fixed. Give both models the same failing tests, withhold the fixes, and count how often each patch passes the full suite.\n\n## Architecture and training\n\nSpaceX trained Grok 5, a **looped [transformer](/glossary/transformer)** with 1.8 trillion parameters, on 100 trillion tokens. A looped transformer runs a token through the same layers more than once. That lets the model do more computation per token while reusing the weights in those layers.\n\nSpaceX reports that the base training run took 11 days on 220,000 NVIDIA GPUs. The team also used [reinforcement learning](/glossary/reinforcement-learning) on tasks that included writing code, operating a computer, and solving engineering problems.\n\n## Limitations and safeguards\n\nArtificial Analysis reported a 6% [hallucination](/glossary/hallucination) rate on AA-Omniscience. That percentage measures wrong answers among the questions Grok missed, answered partially, or skipped. For document analysis, ask for the source page behind each number and check the cited passages before relying on the result.\n\nSpaceX reports testing for harmful responses and attempts to bypass safeguards, with external evaluators involved in some areas. Its launch post says a more detailed safety model card will follow. For agents that can change files or run commands, keep the first run in an isolated workspace and review the diff before merging.",
+    "category": "Models & Architectures",
+    "relatedTerms": [
+      "grok-4-7",
+      "grok-4-6",
+      "xai",
+      "artificial-analysis",
+      "context-window",
+      "tool-calling",
+      "ai-agent",
+      "benchmark",
+      "api",
+      "transformer",
+      "reinforcement-learning",
+      "inference-time-compute",
+      "hallucination"
+    ],
+    "lastUpdated": "2027-01-01",
+    "references": [
+      {
+        "title": "Introducing Grok 5 (SpaceX Super Intelligence)",
+        "url": "https://spacexsi.com/news/grok-5"
+      },
+      {
+        "title": "Grok 5 Beta API specifications and access (SpaceXSI)",
+        "url": "https://docs.grok.com/developers/grok-5-beta"
+      },
+      {
+        "title": "API pricing and long-context thresholds (SpaceXSI)",
+        "url": "https://docs.grok.com/developers/pricing"
+      },
+      {
+        "title": "Grok Build models and pricing (SpaceXSI)",
+        "url": "https://docs.grok.com/build/agents-window/models-and-pricing"
+      },
+      {
+        "title": "Grok 5 evaluation and cost per task (Artificial Analysis)",
+        "url": "https://artificialanalysis.ai/articles/grok-5"
+      },
+      {
+        "title": "Grok 5 reasoning levels and token usage (Artificial Analysis)",
+        "url": "https://artificialanalysis.ai/models/grok-5"
+      },
+      {
+        "title": "Benchmark scores by effort for Grok 5 and Claude Opus 5.6 (Artificial Analysis)",
+        "url": "https://artificialanalysis.ai/models/comparisons/grok-5-vs-claude-opus-5-6"
+      },
+      {
+        "title": "How AA-Omniscience measures hallucination (Artificial Analysis)",
+        "url": "https://artificialanalysis.ai/evaluations/omniscience"
+      }
+    ],
+    "seoDescription": "Grok 5 Beta model card covering API access, the 576K context window, beta pricing, reasoning effort, and coding and document benchmarks against Grok 4.7.",
+    "seoKeywords": [
+      "Grok 5 Beta",
+      "grok-5-beta",
+      "Grok 5 model card",
+      "Grok 5 Beta API",
+      "Grok 5 Beta pricing",
+      "Grok 5 benchmarks",
+      "Grok 5 context window",
+      "Grok 5 vs Grok 4.7",
+      "SpaceX Super Intelligence",
+      "xAI Grok 5"
     ]
   },
   {
@@ -9361,7 +9433,8 @@
       "openai",
       "anthropic",
       "google-deepmind",
-      "meta-ai"
+      "meta-ai",
+      "grok-5-beta"
     ],
     "references": [
       {
